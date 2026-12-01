@@ -9,7 +9,7 @@ QJ = ROOT / "综合词库.qj"
 TSV = ROOT / "综合词库.tsv"
 TXT = ROOT / "综合词库.txt"
 DICT = ROOT / "综合词库.dict.yaml"
-BASE = ROOT / ".omnicrawl/.agent_tmp/files/综合词库.qj.pre_animals"
+BASE = ROOT / ".omnicrawl/.agent_tmp/files/pre_other_update_2026_12/综合词库.qj"
 
 
 def md5(p):

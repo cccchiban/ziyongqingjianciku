@@ -1,0 +1,30 @@
+{
+  "per_source": {
+    "books": {
+      "docs": 1514,
+      "chars": 10499607,
+      "vocab": 372644
+    },
+    "novel": {
+      "docs": 25246,
+      "chars": 22464902,
+      "vocab": 204850
+    },
+    "tianya": {
+      "docs": 63,
+      "chars": 11775161,
+      "vocab": 175895
+    },
+    "tieba": {
+      "docs": 5736086,
+      "chars": 164977261,
+      "vocab": 685378
+    }
+  },
+  "sources": {
+    "books": "中文维基文库 24 部古典与近代白话小说（繁体转简体）",
+    "novel": "HuggingFace honghaier/chinese-novel-dataset 小说续写语料（原书片段）",
+    "tianya": "GitHub gaoshilei/tianya-bak 天涯帖子备份（docx/pdf 抽文字）",
+    "tieba": "HuggingFace kirp/ruozhiba-raw、Orphanage/Baidu_Tieba_SunXiaochuan、roycehe/tieba、KrisTHL181/tieba-sunxiaochuan-ruozhi、Orphanage/Baidu_Tieba_KangYaBeiGuo、Hanversion/Tieba-SomeInteresting"
+  }
+}

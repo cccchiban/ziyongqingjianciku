@@ -1,6 +1,12 @@
 # -*- coding: utf-8 -*-
-"""校验 常用词/常用词.tsv 是否符合仓库规范。"""
-import os, re, sys
+"""校验 常用词/常用词.tsv 是否符合仓库规范。
+
+逐行检查是线性的；与综合库比对时先把本库词→拼音建成一次字典再查，
+不要在每个词的判断里重建整本字典（旧版那样做是 O(n²)，15 万条要跑十几分钟）。
+"""
+import os
+import re
+import sys
 from collections import Counter
 
 HERE = os.path.dirname(os.path.abspath(__file__))
@@ -9,6 +15,8 @@ TSV = os.path.join(WARD, "常用词", "常用词.tsv")
 QJ = os.path.join(WARD, "综合词库.qj")
 
 CJK = re.compile(r"^[\u3400-\u9fff]+$")
+SYL = re.compile(r"^[a-z]+[1-5]$")
+FQ = re.compile(r"^[1-9][0-9]*$")
 
 
 def main():
@@ -22,6 +30,7 @@ def main():
 
     lines = raw.rstrip("\n").split("\n")
     words, prev = [], None
+    self_py = {}
     for i, line in enumerate(lines, 1):
         parts = line.split("\t")
         if len(parts) != 3:
@@ -32,14 +41,15 @@ def main():
             fail.append("第 %d 行词面非纯汉字：%s" % (i, w))
         if len(w) < 2:
             fail.append("第 %d 行词面为单字：%s" % (i, w))
-        if not re.match(r"^[1-9][0-9]*$", fq):
+        if not FQ.match(fq):
             fail.append("第 %d 行词频非正整数：%s" % (i, fq))
         syl = py.split(" ")
         if len(syl) != len(w):
             fail.append("第 %d 行音节数 %d != 字数 %d：%s" % (i, len(syl), len(w), line))
-        if any(not re.match(r"^[a-z]+[1-5]$", s) for s in syl):
+        if any(not SYL.match(s) for s in syl):
             fail.append("第 %d 行音节格式异常：%s" % (i, line))
         words.append(w)
+        self_py[w] = py
         key = (-int(fq), py, w)
         if prev is not None and key < prev:
             fail.append("第 %d 行排序异常：%s" % (i, line))
@@ -65,9 +75,8 @@ def main():
                 if len(p) >= 2:
                     qj[p[0]] = p[1]
         same = [w for w in set(words) if w in qj]
-        conf = [w for w in same if qj[w] != dict(
-            (l.split("\t")[0], l.split("\t")[1]) for l in lines).get(w)]
-        print("与综合库同名 %d，其中拼音不同 %d（已逐条核定，见 stats/pinyin_conflicts.txt）"
+        conf = [w for w in same if qj[w] != self_py[w]]
+        print("与综合库同名 %d，其中拼音不同 %d（清单见 stats2/pinyin_conflicts2.txt）"
               % (len(same), len(conf)))
 
     if fail:

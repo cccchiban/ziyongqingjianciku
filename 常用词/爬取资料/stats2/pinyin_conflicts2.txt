@@ -1,0 +1,744 @@
+# 常用词库与综合库同名异读 743 条（已存在词条一律沿用综合库读音）
+一丁点儿	综合库:yi1 ding1 dian3 er2	常用词:yi1 ding1 dian3 er5
+一不小心	综合库:yi2 bu4 xiao3 xin1	常用词:yi1 bu4 xiao3 xin1
+一事无成	综合库:yi2 shi4 wu2 cheng2	常用词:yi1 shi4 wu2 cheng2
+一五一十	综合库:yi4 wu3 yi4 shi2	常用词:yi1 wu3 yi1 shi2
+一代	综合库:yi2 dai4	常用词:yi1 dai4
+一代人	综合库:yi2 dai4 ren2	常用词:yi1 dai4 ren2
+一代代	综合库:yi2 dai4 dai4	常用词:yi1 dai4 dai4
+一代宗师	综合库:yi2 dai4 zong1 shi1	常用词:yi1 dai4 zong1 shi1
+一代文宗	综合库:yi2 dai4 wen2 zong1	常用词:yi1 dai4 wen2 zong1
+一倍	综合库:yi2 bei4	常用词:yi1 bei4
+一刀两断	综合库:yi4 dao1 liang3 duan4	常用词:yi1 dao1 liang3 duan4
+一分钟	综合库:yi4 fen1 zhong1	常用词:yi1 fen1 zhong1
+一劳永逸	综合库:yi4 lao2 yong3 yi4	常用词:yi1 lao2 yong3 yi4
+一匹	综合库:yi4 pi3	常用词:yi1 pi3
+一半	综合库:yi2 ban4	常用词:yi1 ban4
+一半一半	综合库:yi2 ban4 yi2 ban4	常用词:yi1 ban4 yi1 ban4
+一半儿	综合库:yi2 ban4 er2	常用词:yi1 ban4 er2
+一半左右	综合库:yi2 ban4 zuo3 you4	常用词:yi1 ban4 zuo3 you4
+一厢情愿	综合库:yi4 xiang1 qing2 yuan4	常用词:yi1 xiang1 qing2 yuan4
+一口咬定	综合库:yi4 kou3 yao3 ding4	常用词:yi1 kou3 yao3 ding4
+一口气	综合库:yi4 kou3 qi4	常用词:yi1 kou3 qi4
+一叶扁舟	综合库:yi2 ye4 pian1 zhou1	常用词:yi1 ye4 pian1 zhou1
+一向	综合库:yi2 xiang4	常用词:yi1 xiang4
+一命呜呼	综合库:yi2 ming4 wu1 hu1	常用词:yi1 ming4 wu1 hu1
+一哄而上	综合库:yi4 hong1 er2 shang4	常用词:yi1 hong1 er2 shang4
+一坐一起	综合库:yi1 zuo4 yi4 qi3	常用词:yi1 zuo4 yi1 qi3
+一声不响	综合库:yi4 sheng1 bu4 xiang3	常用词:yi1 sheng1 bu4 xiang3
+一如既往	综合库:yi4 ru2 ji4 wang3	常用词:yi1 ru2 ji4 wang3
+一字不差	综合库:yi1 zi4 bu4 cha1	常用词:yi1 zi4 bu4 cha4
+一定量	综合库:yi2 ding4 liang4	常用词:yi1 ding4 liang4
+一幕	综合库:yi2 mu4	常用词:yi1 mu4
+一年到头	综合库:yi4 nian2 dao4 tou2	常用词:yi1 nian2 dao4 tou2
+一年级	综合库:yi4 nian2 ji2	常用词:yi1 nian2 ji2
+一度	综合库:yi2 du4	常用词:yi1 du4
+一心一意	综合库:yi4 xin1 yi2 yi4	常用词:yi1 xin1 yi1 yi4
+一心为公	综合库:yi1 xin1 wei2 gong1	常用词:yi1 xin1 wei4 gong1
+一怒之下	综合库:yi2 nu4 zhi1 xia4	常用词:yi1 nu4 zhi1 xia4
+一成	综合库:yi4 cheng2	常用词:yi1 cheng2
+一抹黑	综合库:yi1 ma1 hei1	常用词:yi1 mo3 hei1
+一方面	综合库:yi4 fang1 mian4	常用词:yi1 fang1 mian4
+一日三秋	综合库:yi2 ri4 san1 qiu1	常用词:yi1 ri4 san1 qiu1
+一日不见	综合库:yi1 ri4 bu2 jian4	常用词:yi1 ri4 bu4 jian4
+一旦	综合库:yi2 dan4	常用词:yi1 dan4
+一月	综合库:yi2 yue4	常用词:yi1 yue4
+一月份	综合库:yi2 yue4 fen4	常用词:yi1 yue4 fen4
+一望无垠	综合库:yi2 wang4 wu2 yin2	常用词:yi1 wang4 wu2 yin2
+一望无际	综合库:yi2 wang4 wu2 ji4	常用词:yi1 wang4 wu2 ji4
+一次性	综合库:yi2 ci4 xing4	常用词:yi1 ci4 xing4
+一步步	综合库:yi2 bu4 bu4	常用词:yi1 bu4 bu4
+一气之下	综合库:yi2 qi4 zhi1 xia4	常用词:yi1 qi4 zhi1 xia4
+一泻千里	综合库:yi2 xie4 qian1 li3	常用词:yi1 xie4 qian1 li3
+一流	综合库:yi4 liu2	常用词:yi1 liu2
+一清二楚	综合库:yi4 qing1 er4 chu3	常用词:yi1 qing1 er4 chu3
+一点一滴	综合库:yi4 dian3 yi1 di1	常用词:yi1 dian3 yi1 di1
+一点一点	综合库:yi4 dian3 yi4 dian3	常用词:yi1 dian3 yi1 dian3
+一点儿	综合库:yi4 dian3 er2	常用词:yi1 dian3 er2
+一点半	综合库:yi4 dian3 ban4	常用词:yi1 dian3 ban4
+一点半点	综合库:yi4 dian3 ban4 dian3	常用词:yi1 dian3 ban4 dian3
+一点多	综合库:yi4 dian3 duo1	常用词:yi1 dian3 duo1
+一点灵犀	综合库:yi4 dian3 ling2 xi1	常用词:yi1 dian3 ling2 xi1
+一点点	综合库:yi4 dian3 dian3	常用词:yi1 dian3 dian3
+一点红	综合库:yi4 dian3 hong2	常用词:yi1 dian3 hong2
+一片空白	综合库:yi2 pian4 kong4 bai2	常用词:yi1 pian4 kong4 bai2
+一生一世	综合库:yi4 sheng1 yi2 shi4	常用词:yi1 sheng1 yi1 shi4
+一生一代	综合库:yi1 sheng1 yi2 dai4	常用词:yi1 sheng1 yi1 dai4
+一百	综合库:yi4 bai3	常用词:yi1 bai3
+一百万	综合库:yi4 bai3 wan4	常用词:yi1 bai3 wan4
+一百两	综合库:yi4 bai3 liang3	常用词:yi1 bai3 liang3
+一百个	综合库:yi4 bai3 ge4	常用词:yi1 bai3 ge4
+一百倍	综合库:yi4 bai3 bei4	常用词:yi1 bai3 bei4
+一百元	综合库:yi4 bai3 yuan2	常用词:yi1 bai3 yuan2
+一百分	综合库:yi4 bai3 fen1	常用词:yi1 bai3 fen1
+一百名	综合库:yi4 bai3 ming2	常用词:yi1 bai3 ming2
+一百块	综合库:yi4 bai3 kuai4	常用词:yi1 bai3 kuai4
+一百多	综合库:yi4 bai3 duo1	常用词:yi1 bai3 duo1
+一百多万	综合库:yi4 bai3 duo1 wan4	常用词:yi1 bai3 duo1 wan4
+一百多年	综合库:yi4 bai3 duo1 nian2	常用词:yi1 bai3 duo1 nian2
+一百年	综合库:yi4 bai3 nian2	常用词:yi1 bai3 nian2
+一百遍	综合库:yi4 bai3 bian4	常用词:yi1 bai3 bian4
+一百零八	综合库:yi4 bai3 ling2 ba1	常用词:yi1 bai3 ling2 ba1
+一等奖	综合库:yi4 deng3 jiang3	常用词:yi1 deng3 jiang3
+一而再	综合库:yi4 er2 zai4	常用词:yi1 er2 zai4
+一致	综合库:yi2 zhi4	常用词:yi1 zhi4
+一致性	综合库:yi2 zhi4 xing4	常用词:yi1 zhi4 xing4
+一般性	综合库:yi4 ban1 xing4	常用词:yi1 ban1 xing4
+一般无二	综合库:yi4 ban1 wu2 er4	常用词:yi1 ban1 wu2 er4
+一般来讲	综合库:yi4 ban1 lai2 jiang3	常用词:yi1 ban1 lai2 jiang3
+一般来说	综合库:yi4 ban1 lai2 shuo1	常用词:yi1 ban1 lai2 shuo1
+一般般	综合库:yi4 ban1 ban1	常用词:yi1 ban1 ban1
+一般说来	综合库:yi4 ban1 shuo1 lai2	常用词:yi1 ban1 shuo1 lai2
+一览无遗	综合库:yi4 lan3 wu2 yi2	常用词:yi1 lan3 wu2 yi2
+一言中的	综合库:yi4 yan2 zhong4 di4	常用词:yi1 yan2 zhong4 di4
+一言九鼎	综合库:yi4 yan2 jiu3 ding3	常用词:yi1 yan2 jiu3 ding3
+一诺千金	综合库:yi2 nuo4 qian1 jin1	常用词:yi1 nuo4 qian1 jin1
+一贯	综合库:yi2 guan4	常用词:yi1 guan4
+一路平安	综合库:yi2 lu4 ping2 an1	常用词:yi1 lu4 ping2 an1
+一蹴而就	综合库:yi2 cu4 er2 jiu4	常用词:yi1 cu4 er2 jiu4
+一通	综合库:yi2 tong4	常用词:yi1 tong4
+一通百通	综合库:yi2 tong4 bai3 tong1	常用词:yi1 tong4 bai3 tong1
+一隅	综合库:yi4 yu2	常用词:yi1 yu2
+一面	综合库:yi2 mian4	常用词:yi1 mian4
+一面之交	综合库:yi2 mian4 zhi1 jiao1	常用词:yi1 mian4 zhi1 jiao1
+一面之缘	综合库:yi2 mian4 zhi1 yuan2	常用词:yi1 mian4 zhi1 yuan2
+一鸣惊人	综合库:yi4 ming2 jing1 ren2	常用词:yi1 ming2 jing1 ren2
+七重	综合库:qi1 chong2	常用词:qi1 zhong4
+万乘之尊	综合库:wan4 sheng4 zhi1 zun1	常用词:wan4 cheng2 zhi1 zun1
+万里长空	综合库:wan4 li3 chang2 kong1	常用词:wan4 li3 zhang3 kong1
+三星电子	综合库:san1 xing1 dian4 zi3	常用词:san1 xing1 dian4 zi5
+上了贼船	综合库:shang4 le2 zei2 chuan2	常用词:shang4 le5 zei2 chuan2
+下一代	综合库:xia4 yi2 dai4	常用词:xia4 yi1 dai4
+不义	综合库:bu2 yi4	常用词:bu4 yi4
+不仁不义	综合库:bu4 ren2 bu2 yi4	常用词:bu4 ren2 bu4 yi4
+不住	综合库:bu2 zhu4	常用词:bu4 zhu4
+不孝之子	综合库:bu4 xiao4 zhi1 zi3	常用词:bu4 xiao4 zhi1 zi5
+不寐	综合库:bu2 mei4	常用词:bu4 mei4
+不对劲	综合库:bu2 dui4 jin4	常用词:bu4 dui4 jin4
+不对味	综合库:bu2 dui4 wei4	常用词:bu4 dui4 wei4
+不对称性	综合库:bu4 dui4 chen4 xing4	常用词:bu4 dui4 cheng1 xing4
+不悦	综合库:bu2 yue4	常用词:bu4 yue4
+不拔一毛	综合库:bu4 ba2 yi4 mao2	常用词:bu4 ba2 yi1 mao2
+不测风云	综合库:bu4 ce4 ce1 yun2	常用词:bu4 ce4 feng1 yun2
+不用说	综合库:bu2 yong4 shuo1	常用词:bu4 yong4 shuo1
+不破不立	综合库:bu2 po4 bu2 li4	常用词:bu4 po4 bu4 li4
+不见	综合库:bu2 jian4	常用词:bu4 jian4
+不见不散	综合库:bu2 jian4 bu2 san4	常用词:bu4 jian4 bu4 san4
+不见得	综合库:bu2 jian4 de5	常用词:bu4 jian4 de5
+不见森林	综合库:bu2 jian4 sen1 lin2	常用词:bu4 jian4 sen1 lin2
+不见泰山	综合库:bu2 jian4 tai4 shan1	常用词:bu4 jian4 tai4 shan1
+与人无争	综合库:yu2 ren2 wu2 zheng1	常用词:yu3 ren2 wu2 zheng1
+与鬼为邻	综合库:yu3 gui3 wei2 lin2	常用词:yu3 gui3 wei4 lin2
+丘处机	综合库:qiu1 chu3 ji1	常用词:qiu1 chu4 ji1
+丢三拉四	综合库:diu5 san1 la1 si4	常用词:diu1 san1 la1 si4
+丧门星	综合库:sang4 men2 xing1	常用词:sang1 men2 xing1
+中子	综合库:zhong1 zi3	常用词:zhong1 zi5
+丰都	综合库:feng1 du1	常用词:feng1 dou1
+串行	综合库:chuan4 hang2	常用词:chuan4 xing2
+为今之计	综合库:wei2 jin1 zhi1 ji4	常用词:wei4 jin1 zhi1 ji4
+举国一致	综合库:ju3 guo2 yi2 zhi4	常用词:ju3 guo2 yi1 zhi4
+乌拉圭	综合库:wu1 la1 gui1	常用词:wu1 la5 gui1
+九死一生	综合库:jiu3 si3 yi4 sheng1	常用词:jiu3 si3 yi1 sheng1
+九牛一毛	综合库:jiu3 niu2 yi4 mao2	常用词:jiu3 niu2 yi1 mao2
+买不到	综合库:mai3 bu2 dao4	常用词:mai3 bu4 dao4
+乱成一团	综合库:luan4 cheng2 yi4 tuan2	常用词:luan4 cheng2 yi1 tuan2
+乱扣帽子	综合库:luan4 kou4 mao4 zi3	常用词:luan4 kou4 mao4 zi5
+事件处理	综合库:shi4 jian4 chu4 li3	常用词:shi4 jian4 chu3 li3
+事假	综合库:shi4 jia3	常用词:shi4 jia4
+事务处理	综合库:shi4 wu4 chu4 li3	常用词:shi4 wu4 chu3 li3
+二十一个	综合库:er4 shi2 yi2 ge4	常用词:er4 shi2 yi1 ge4
+二杆子	综合库:er4 gan1 zi3	常用词:er4 gan1 zi5
+二流子	综合库:er4 liu2 zi3	常用词:er4 liu2 zi5
+云中子	综合库:yun2 zhong1 zi3	常用词:yun2 zhong1 zi5
+互调	综合库:hu4 tiao2	常用词:hu4 diao4
+五脊六兽	综合库:wu3 ji2 liu4 shou4	常用词:wu3 ji3 liu4 shou4
+人如潮涌	综合库:ren2 ru2 chao2 yong1	常用词:ren2 ru2 chao2 yong3
+人工干预	综合库:ren2 gong1 gan4 yu4	常用词:ren2 gong1 gan1 yu4
+仔仔细细	综合库:zi3 zi3 xi4 xi4	常用词:zai3 zi3 xi4 xi4
+付之一炬	综合库:fu4 zhi1 yi2 ju4	常用词:fu4 zhi1 yi1 ju4
+仙乐	综合库:xian1 yue4	常用词:xian1 le4
+以进为退	综合库:yi3 jin4 wei2 tui4	常用词:yi3 jin4 wei4 tui4
+伊阿宋	综合库:yi1 a1 song1	常用词:yi1 a1 song4
+会稽山	综合库:kuai4 ji1 shan1	常用词:hui4 ji1 shan1
+伶牙利爪	综合库:ling2 ya2 li4 zhao3	常用词:ling2 ya2 li4 zhua3
+伺服电机	综合库:si4 fu2 dian4 ji1	常用词:ci4 fu2 dian4 ji1
+佛宝	综合库:fo2 bao3	常用词:fu2 bao3
+佛得角	综合库:fo2 de2 jiao3	常用词:fu2 de2 jiao3
+佛心	综合库:fo2 xin1	常用词:fu2 xin1
+佣金	综合库:yong1 jin1	常用词:yong4 jin1
+供认不讳	综合库:gong4 ren4 bu2 hui4	常用词:gong4 ren4 bu4 hui4
+保不住	综合库:bao3 bu2 zhu4	常用词:bao3 bu4 zhu4
+倒也不是	综合库:dao4 ye3 bu2 shi4	常用词:dao4 ye3 bu4 shi4
+倒卖	综合库:dao4 mai4	常用词:dao3 mai4
+倒序	综合库:dao4 xu4	常用词:dao3 xu4
+倒栽葱	综合库:dao4 zai1 cong1	常用词:dao3 zai1 cong1
+值得一提	综合库:zhi2 de2 yi4 ti2	常用词:zhi2 de2 yi1 ti2
+倾倒	综合库:qing1 dao4	常用词:qing1 dao3
+倾肠倒腹	综合库:qing1 chang2 dao4 fu3	常用词:qing1 chang2 dao4 fu4
+儿女之债	综合库:er2 nu3 zhi1 zhai4	常用词:er2 nv3 zhi1 zhai4
+兜率天	综合库:dou1 shuai4 tian1	常用词:dou1 lv4 tian1
+关尹子	综合库:guan1 yin3 zi3	常用词:guan1 yin3 zi5
+兴趣小组	综合库:xing1 qu4 xiao3 zu3	常用词:xing4 qu4 xiao3 zu3
+典当行	综合库:dian3 dang4 hang2	常用词:dian3 dang4 xing2
+内应力	综合库:nei4 ying1 li4	常用词:nei4 ying4 li4
+冰溜子	综合库:bing1 liu1 zi3	常用词:bing1 liu1 zi5
+冲子	综合库:chong1 zi5	常用词:chong4 zi5
+冷轧	综合库:leng3 zha2	常用词:leng3 ya4
+准妈妈	综合库:zhun3 ma1 ma5	常用词:zhun3 ma1 ma1
+击中	综合库:ji1 zhong1	常用词:ji1 zhong4
+凿子	综合库:zao2 zi3	常用词:zao2 zi5
+刀刀见血	综合库:dao1 dao1 jian4 xue4	常用词:dao1 dao1 jian4 xie3
+分浅缘薄	综合库:fen4 qian3 yuan2 bo2	常用词:fen1 qian3 yuan2 bao2
+切割机	综合库:qie4 ge1 ji1	常用词:qie1 ge1 ji1
+切合实际	综合库:qie1 he2 shi2 ji4	常用词:qie4 he2 shi2 ji4
+划地为牢	综合库:hua4 di4 wei2 lao2	常用词:hua2 di4 wei2 lao2
+列子	综合库:lie4 zi3	常用词:lie4 zi5
+利齿伶牙	综合库:li4 chi3 ling2 ya1	常用词:li4 chi3 ling2 ya2
+别别扭扭	综合库:bie4 bie4 niu3 niu3	常用词:bie2 bie4 niu3 niu3
+刹帝利	综合库:cha4 di4 li4	常用词:sha1 di4 li4
+刹海	综合库:cha4 hai3	常用词:sha1 hai3
+削尖脑袋	综合库:xiao1 jian1 nao3 dai4	常用词:xue1 jian1 nao3 dai4
+前程似锦	综合库:qian2 cheng2 si4 jin3	常用词:qian2 cheng2 shi4 jin3
+剥皮机	综合库:bo1 pi2 ji1	常用词:bao1 pi2 ji1
+剥除	综合库:bo1 chu2	常用词:bao1 chu2
+剪子	综合库:jian3 zi3	常用词:jian3 zi5
+劈里啪啦	综合库:pi1 li3 pa1 la1	常用词:pi1 li3 pa1 la5
+力薄才疏	综合库:li4 bo2 cai2 shu1	常用词:li4 bao2 cai2 shu1
+加一点	综合库:jia1 yi4 dian3	常用词:jia1 yi1 dian3
+加在一起	综合库:jia1 zai4 yi4 qi3	常用词:jia1 zai4 yi1 qi3
+劲松	综合库:jin4 song1	常用词:jing4 song1
+劲舞团	综合库:jing4 wu3 tuan2	常用词:jin4 wu3 tuan2
+勉勉强强	综合库:mian3 mian3 qiang3 qiang3	常用词:mian3 mian3 qiang3 qiang2
+勒克斯	综合库:le4 ke4 si1	常用词:lei1 ke4 si1
+勒庞	综合库:le4 pang2	常用词:lei1 pang2
+化公为私	综合库:hua4 gong1 wei2 si1	常用词:hua4 gong1 wei4 si1
+北斗神拳	综合库:bei3 dou4 shen2 quan2	常用词:bei3 dou3 shen2 quan2
+十一个	综合库:shi2 yi2 ge4	常用词:shi2 yi1 ge4
+十一点	综合库:shi2 yi4 dian3	常用词:shi2 yi1 dian3
+十一点半	综合库:shi2 yi4 dian3 ban4	常用词:shi2 yi1 dian3 ban4
+十重	综合库:shi2 chong2	常用词:shi2 zhong4
+千人一面	综合库:qian1 ren2 yi2 mian4	常用词:qian1 ren2 yi1 mian4
+半瓶子醋	综合库:ban4 ping2 zi3 cu4	常用词:ban4 ping2 zi5 cu4
+协同效应	综合库:xie2 tong2 xiao4 ying1	常用词:xie2 tong2 xiao4 ying4
+协处理器	综合库:xie2 chu4 li3 qi4	常用词:xie2 chu3 li3 qi4
+单雄信	综合库:shan4 xiong2 xin4	常用词:dan1 xiong2 xin4
+卜算	综合库:bu3 suan4	常用词:bo5 suan4
+占为己有	综合库:zhan4 wei2 ji3 you3	常用词:zhan4 wei4 ji3 you3
+卡子	综合库:qia3 zi3	常用词:qia3 zi5
+印把子	综合库:yin4 ba4 zi3	常用词:yin4 ba4 zi5
+压差	综合库:ya1 cha1	常用词:ya1 cha4
+压板	综合库:ya1 ban3	常用词:ya4 ban3
+原子光谱	综合库:yuan2 zi3 guang1 pu3	常用词:yuan2 zi5 guang1 pu3
+原子化	综合库:yuan2 zi3 hua4	常用词:yuan2 zi5 hua4
+去离子水	综合库:qu4 li2 zi3 shui3	常用词:qu4 li2 zi5 shui3
+及时处理	综合库:ji2 shi2 chu4 li3	常用词:ji2 shi2 chu3 li3
+双生子	综合库:shuang1 sheng1 zi3	常用词:shuang1 sheng1 zi5
+反应釜	综合库:fan3 ying1 fu3	常用词:fan3 ying4 fu3
+叠石为山	综合库:die2 shi2 wei2 shan1	常用词:die2 shi2 wei4 shan1
+另一半	综合库:ling4 yi2 ban4	常用词:ling4 yi1 ban4
+另一方面	综合库:ling4 yi4 fang1 mian4	常用词:ling4 yi1 fang1 mian4
+另一面	综合库:ling4 yi2 mian4	常用词:ling4 yi1 mian4
+叫化子	综合库:jiao4 hua1 zi3	常用词:jiao4 hua1 zi5
+可不是	综合库:ke3 bu2 shi4	常用词:ke3 bu4 shi4
+台柱子	综合库:tai2 zhu4 zi3	常用词:tai2 zhu4 zi5
+各尽其责	综合库:ge4 jin4 qi2 ze2	常用词:ge4 jin3 qi2 ze2
+合在一起	综合库:he2 zai4 yi4 qi3	常用词:he2 zai4 yi1 qi3
+同行者	综合库:tong2 xing2 zhe3	常用词:tong2 hang2 zhe3
+后处理	综合库:hou4 chu4 li3	常用词:hou4 chu3 li3
+吐蕃	综合库:tu3 fan1	常用词:tu3 bo1
+君不见	综合库:jun1 bu2 jian4	常用词:jun1 bu4 jian4
+吠舍	综合库:fei4 she4	常用词:fei4 she3
+听不见	综合库:ting1 bu2 jian4	常用词:ting1 bu4 jian4
+听而不闻	综合库:ting1 er2 bu2 wen2	常用词:ting1 er2 bu4 wen2
+告一段落	综合库:gao4 yi2 duan4 luo4	常用词:gao4 yi1 duan4 luo4
+命令行	综合库:ming4 ling4 hang2	常用词:ming4 ling4 xing2
+和隋之珍	综合库:he2 sui2 zhi1 zhen3	常用词:he2 sui2 zhi1 zhen1
+咿咿呀呀	综合库:yi1 yi1 ya1 ya1	常用词:yi1 yi1 ya1 ya5
+响应速度	综合库:xiang3 ying1 su4 du4	常用词:xiang3 ying4 su4 du4
+哽哽咽咽	综合库:geng3 geng3 ye4 ye4	常用词:geng3 geng3 ye4 yan4
+唯妙唯肖	综合库:wei2 miao4 wei2 xiao4	常用词:wei2 miao4 wei2 xiao1
+嗳声叹气	综合库:ai1 sheng1 tan4 qi4	常用词:ai4 sheng1 tan4 qi4
+嘴子	综合库:zui3 zi3	常用词:zui3 zi5
+嚼舌头	综合库:jiao2 she2 tou2	常用词:jiao2 she2 tou5
+四重	综合库:si4 chong2	常用词:si4 zhong4
+回帖	综合库:hui2 tie3	常用词:hui2 tie1
+回避行为	综合库:hui2 bi4 xing2 wei4	常用词:hui2 bi4 xing2 wei2
+因子	综合库:yin1 zi5	常用词:yin1 zi3
+图像处理	综合库:tu2 xiang4 chu4 li3	常用词:tu2 xiang4 chu3 li3
+场效应管	综合库:chang3 xiao4 ying1 guan3	常用词:chang3 xiao4 ying4 guan3
+坐不住	综合库:zuo4 bu2 zhu4	常用词:zuo4 bu4 zhu4
+坐贾行商	综合库:zuo4 gu3 xing2 shang1	常用词:zuo4 jia3 xing2 shang1
+塞勒	综合库:sai1 le4	常用词:sai1 lei1
+壁上观	综合库:bi4 shang4 guang1	常用词:bi4 shang4 guan1
+壮夫不为	综合库:zhuang4 fu1 bu4 wei2	常用词:zhuang4 fu1 bu4 wei4
+处理事件	综合库:chu4 li3 shi4 jian4	常用词:chu3 li3 shi4 jian4
+处理单元	综合库:chu4 li3 dan1 yuan2	常用词:chu3 li3 dan1 yuan2
+处理意见	综合库:chu4 li3 yi4 jian4	常用词:chu3 li3 yi4 jian4
+处理程序	综合库:chu4 li3 cheng2 xu4	常用词:chu3 li3 cheng2 xu4
+处理速度	综合库:chu4 li3 su4 du4	常用词:chu3 li3 su4 du4
+多一点	综合库:duo1 yi4 dian3	常用词:duo1 yi1 dian3
+多劳多得	综合库:duo1 lao2 duo1 de2	常用词:duo1 lao2 duo1 de5
+夜曲	综合库:ye4 qu1	常用词:ye4 qu3
+够不着	综合库:gou4 bu4 zhao2	常用词:gou4 bu4 zhe5
+大不一样	综合库:da4 bu4 yi2 yang4	常用词:da4 bu4 yi1 yang4
+大出风头	综合库:da4 chu1 feng1 tou2	常用词:da4 chu1 feng1 tou5
+大发横财	综合库:da4 fa1 heng2 cai2	常用词:da4 fa1 heng4 cai2
+大喝一声	综合库:da4 he4 yi1 sheng1	常用词:da4 he1 yi1 sheng1
+大差	综合库:da4 cha1	常用词:da4 cha4
+大椎	综合库:da4 zhui1	常用词:da4 chui2
+大都会	综合库:da4 dou1 hui4	常用词:da4 du1 hui4
+大黄鱼	综合库:da4 huang2 yu2	常用词:dai4 huang2 yu2
+天兵神将	综合库:tian1 bing1 shen2 jiang4	常用词:tian1 bing1 shen2 jiang1
+天子门生	综合库:tian1 zi3 men2 sheng1	常用词:tian1 zi5 men2 sheng1
+天都	综合库:tian1 du1	常用词:tian1 dou1
+奥古斯都	综合库:ao4 gu3 si1 du1	常用词:ao4 gu3 si1 dou1
+好久不见	综合库:hao3 jiu3 bu2 jian4	常用词:hao3 jiu3 bu4 jian4
+好吃好喝	综合库:hao4 chi1 hao4 he1	常用词:hao3 chi1 hao3 he1
+好生恶杀	综合库:hao4 sheng1 wu4 sha1	常用词:hao3 sheng1 e4 sha1
+好高鹜远	综合库:hao3 gao1 wu4 yuan3	常用词:hao4 gao1 wu4 yuan3
+妥妥当当	综合库:tuo3 tuo3 dang4 dang4	常用词:tuo3 tuo3 dang4 dang1
+嫣然一笑	综合库:yan1 ran2 yi2 xiao4	常用词:yan1 ran2 yi1 xiao4
+子京	综合库:zi3 jing1	常用词:zi5 jing1
+子句	综合库:zi5 ju4	常用词:zi3 ju4
+子承父业	综合库:zi3 cheng2 fu4 ye4	常用词:zi5 cheng2 fu4 ye4
+字长	综合库:zi4 chang2	常用词:zi4 zhang3
+孤子	综合库:gu1 zi3	常用词:gu1 zi5
+孤注一掷	综合库:gu1 zhu4 yi2 zhi4	常用词:gu1 zhu4 yi1 zhi4
+孺子牛	综合库:ru2 zi3 niu2	常用词:ru2 zi5 niu2
+安全更新	综合库:an1 quan2 geng4 xin1	常用词:an1 quan2 geng1 xin1
+完全一致	综合库:wan2 quan2 yi2 zhi4	常用词:wan2 quan2 yi1 zhi4
+定子	综合库:ding4 zi3	常用词:ding4 zi5
+宝贝疙瘩	综合库:bao3 bei4 ge1 da1	常用词:bao3 bei4 ge1 da5
+实时处理	综合库:shi2 shi2 chu4 li3	常用词:shi2 shi2 chu3 li3
+密勒	综合库:mi4 le4	常用词:mi4 lei1
+富而好礼	综合库:fu4 er2 hao4 li3	常用词:fu4 er2 hao3 li3
+寒颤	综合库:han2 chan4	常用词:han2 zhan4
+对不住	综合库:dui4 bu2 zhu4	常用词:dui4 bu4 zhu4
+对应点	综合库:dui4 ying1 dian3	常用词:dui4 ying4 dian3
+寻短见	综合库:xin2 duan3 jian4	常用词:xun2 duan3 jian4
+将遇良才	综合库:jiang4 yu4 liang2 cai2	常用词:jiang1 yu4 liang2 cai2
+小差	综合库:xiao3 chai1	常用词:xiao3 cha4
+少年老诚	综合库:shao4 nian2 lao3 cheng2	常用词:shao3 nian2 lao3 cheng2
+尝鼎一脔	综合库:chang2 ding3 yi4 luan2	常用词:chang2 ding3 yi1 luan2
+尺子	综合库:chi3 zi3	常用词:chi3 zi5
+尽其在我	综合库:jin4 qi2 zai4 wo3	常用词:jin3 qi2 zai4 wo3
+屎盆子	综合库:shi3 pen2 zi3	常用词:shi3 pen2 zi5
+山参	综合库:shan1 shen1	常用词:shan1 can1
+巡更	综合库:xun2 geng4	常用词:xun2 geng1
+左支右吾	综合库:zuo3 zhi1 you4 wu1	常用词:zuo3 zhi1 you4 wu2
+差一点	综合库:cha4 yi4 dian3	常用词:cha4 yi1 dian3
+巴勒斯	综合库:ba1 le4 si1	常用词:ba1 lei1 si1
+巴士底狱	综合库:ba1 shi4 di4 yu4	常用词:ba1 shi4 di3 yu4
+巷道	综合库:xiang4 dao4	常用词:hang4 dao4
+干卿何事	综合库:gan1 qing1 he2 shi4	常用词:gan4 qing1 he2 shi4
+干国之器	综合库:gan1 guo2 zhi1 qi4	常用词:gan4 guo2 zhi1 qi4
+干干脆脆	综合库:gan1 gan1 cui4 cui4	常用词:gan4 gan4 cui4 cui4
+干扰信号	综合库:gan4 rao3 xin4 hao4	常用词:gan1 rao3 xin4 hao4
+干扰源	综合库:gan4 rao3 yuan2	常用词:gan1 rao3 yuan2
+干燥器	综合库:gan4 zao4 qi4	常用词:gan1 zao4 qi4
+干燥机	综合库:gan4 zao4 ji1	常用词:gan1 zao4 ji1
+平铺	综合库:ping2 pu4	常用词:ping2 pu1
+年休假	综合库:nian2 xiu1 jia3	常用词:nian2 xiu1 jia4
+年轻一代	综合库:nian2 qing1 yi2 dai4	常用词:nian2 qing1 yi1 dai4
+并不一定	综合库:bing4 bu4 yi2 ding4	常用词:bing4 bu4 yi1 ding4
+并行处理	综合库:bing4 xing2 chu4 li3	常用词:bing4 xing2 chu3 li3
+广成子	综合库:guang3 cheng2 zi3	常用词:guang3 cheng2 zi5
+广泛应用	综合库:guang3 fan4 ying1 yong4	常用词:guang3 fan4 ying4 yong4
+庄子	综合库:zhuang1 zi3	常用词:zhuang1 zi5
+应天顺时	综合库:ying4 tian1 shun4 shi2	常用词:ying1 tian1 shun4 shi2
+应用层	综合库:ying1 yong4 ceng2	常用词:ying4 yong4 ceng2
+应用服务	综合库:ying1 yong4 fu2 wu4	常用词:ying4 yong4 fu2 wu4
+应用环境	综合库:ying1 yong4 huan2 jing4	常用词:ying4 yong4 huan2 jing4
+应用程序	综合库:ying1 yong4 cheng2 xu4	常用词:ying4 yong4 cheng2 xu4
+应用逻辑	综合库:ying1 yong4 luo2 ji2	常用词:ying4 yong4 luo2 ji2
+应用领域	综合库:ying1 yong4 ling3 yu4	常用词:ying4 yong4 ling3 yu4
+应答器	综合库:ying1 da2 qi4	常用词:ying4 da2 qi4
+废水处理	综合库:fei4 shui3 chu4 li3	常用词:fei4 shui3 chu3 li3
+弃短取长	综合库:qi4 duan3 qu3 chang2	常用词:qi4 duan3 qu3 zhang3
+弹出	综合库:tan2 chu1	常用词:dan4 chu1
+弹开	综合库:tan2 kai1	常用词:dan4 kai1
+徐长卿	综合库:xu2 chang2 qing1	常用词:xu2 zhang3 qing1
+得不到	综合库:de2 bu2 dao4	常用词:de2 bu4 dao4
+微露	综合库:wei1 lou4	常用词:wei1 lu4
+忍不住	综合库:ren3 bu2 zhu4	常用词:ren3 bu4 zhu4
+忍饥挨饿	综合库:ren3 ji1 ai1 e4	常用词:ren3 ji1 ai2 e4
+忠臣孝子	综合库:zhong1 chen2 xiao4 zi3	常用词:zhong1 chen2 xiao4 zi5
+怀才不遇	综合库:huai2 cai2 bu2 yu4	常用词:huai2 cai2 bu4 yu4
+恣意妄为	综合库:zi1 yi4 wang4 wei2	常用词:zi4 yi4 wang4 wei2
+悲悲切切	综合库:bei1 bei1 qie4 qie4	常用词:bei1 bei1 qie4 qie1
+想不到	综合库:xiang3 bu2 dao4	常用词:xiang3 bu4 dao4
+感应式	综合库:gan3 ying1 shi4	常用词:gan3 ying4 shi4
+感应电流	综合库:gan3 ying1 dian4 liu2	常用词:gan3 ying4 dian4 liu2
+慢慢腾腾	综合库:man4 man4 teng1 teng1	常用词:man4 man4 teng2 teng2
+憋不住	综合库:bie1 bu2 zhu4	常用词:bie1 bu4 zhu4
+懒懒散散	综合库:lan3 lan3 san3 san3	常用词:lan3 lan3 san3 san4
+战争贩子	综合库:zhan4 zheng1 fan4 zi3	常用词:zhan4 zheng1 fan4 zi5
+戳脊梁骨	综合库:chuo1 ji2 liang2 gu3	常用词:chuo1 ji3 liang2 gu3
+戴绿帽子	综合库:dai4 lv4 mao4 zi3	常用词:dai4 lv4 mao4 zi5
+打不着	综合库:da3 bu4 zhao1	常用词:da3 bu4 zhe5
+打小报告	综合库:da3 ru4 leng3 gong1	常用词:da3 xiao3 bao4 gao4
+托勒密	综合库:tuo1 le4 mi4	常用词:tuo1 lei1 mi4
+扛不住	综合库:kang2 bu2 zhu4	常用词:kang2 bu4 zhu4
+执鞭随蹬	综合库:zhi2 bian1 sui2 deng4	常用词:zhi2 bian1 sui2 deng1
+扬幡擂鼓	综合库:yang2 fan2 lei2 gu3	常用词:yang2 fan1 lei2 gu3
+批处理	综合库:pi1 chu4 li3	常用词:pi1 chu3 li3
+承受不住	综合库:cheng2 shou4 bu2 zhu4	常用词:cheng2 shou4 bu4 zhu4
+报关行	综合库:bao4 guan1 hang2	常用词:bao4 guan1 xing2
+披枷带锁	综合库:jin1 jia1 yu4 suo3	常用词:pi1 jia1 dai4 suo3
+抱朴子	综合库:bao4 pu3 zi3	常用词:bao4 pu3 zi5
+拉胯	综合库:la1 kua3	常用词:la1 kua4
+拔来报往	综合库:ba2 lai2 fu4 wang3	常用词:ba2 lai2 bao4 wang3
+拜把子	综合库:bai4 ba3 zi3	常用词:bai4 ba3 zi5
+拜相封侯	综合库:bai4 xiang4 feng1 hou2	常用词:bai4 xiang1 feng1 hou2
+拦不住	综合库:lan2 bu2 zhu4	常用词:lan2 bu4 zhu4
+拧紧	综合库:ning2 jin3	常用词:ning3 jin3
+挑战赛	综合库:tiao1 zhan4 sai4	常用词:tiao3 zhan4 sai4
+挡不住	综合库:dang3 bu2 zhu4	常用词:dang3 bu4 zhu4
+捅娄子	综合库:tong3 lou2 zi3	常用词:tong3 lou2 zi5
+捏手捏脚	综合库:nie1 sho3 nie1 jiao3	常用词:nie1 shou3 nie1 jiao3
+探亲假	综合库:tan4 qin1 jia3	常用词:tan4 qin1 jia4
+掸邦	综合库:shan4 bang1	常用词:dan3 bang1
+掺合	综合库:chan1 he2	常用词:can4 he2
+摆架子	综合库:bai3 jia4 zi3	常用词:bai3 jia4 zi5
+摸不到	综合库:mo1 bu2 dao4	常用词:mo1 bu4 dao4
+撑不住	综合库:cheng1 bu2 zhu4	常用词:cheng1 bu4 zhu4
+撒播	综合库:sa1 bo1	常用词:sa3 bo1
+撒沙子	综合库:sa1 sha1 zi3	常用词:sa1 sha1 zi5
+撬杠	综合库:qiao4 gang1	常用词:qiao4 gang4
+攒机	综合库:cuan2 ji1	常用词:zan3 ji1
+收不到	综合库:shou1 bu2 dao4	常用词:shou1 bu4 dao4
+攻其一点	综合库:gong1 qi2 yi4 dian3	常用词:gong1 qi2 yi1 dian3
+攻城掠地	综合库:gong1 cheng2 lve3 di4	常用词:gong1 cheng2 lve4 di4
+故伎重演	综合库:gu4 ji4 zhong4 yan3	常用词:gu4 ji4 chong2 yan3
+敌不住	综合库:di2 bu2 zhu4	常用词:di2 bu4 zhu4
+敢做敢为	综合库:gan3 zuo4 gan3 wei2	常用词:gan3 zuo4 gan3 wei4
+散件	综合库:san4 jian4	常用词:san3 jian4
+散货	综合库:san3 huo4	常用词:san4 huo4
+斗牛	综合库:dou3 niu2	常用词:dou4 niu2
+断行	综合库:duan4 hang2	常用词:duan4 xing2
+新一代	综合库:xin1 yi2 dai4	常用词:xin1 yi1 dai4
+旋转轴	综合库:xuan2 zhuan3 zhou2	常用词:xuan2 zhuan4 zhou2
+无后为大	综合库:wu2 hou4 wei2 da4	常用词:wu2 hou4 wei4 da4
+日复一日	综合库:ri4 fu4 yi2 ri4	常用词:ri4 fu4 yi1 ri4
+星移斗换	综合库:xing1 yi2 dou3 huan4	常用词:xing1 yi2 dou4 huan4
+春梦一场	综合库:chun1 meng4 yi1 chang3	常用词:chun1 meng4 yi1 chang2
+晚一点	综合库:wan3 yi4 dian3	常用词:wan3 yi1 dian3
+更待何时	综合库:geng4 da4 he2 shi2	常用词:geng4 dai4 he2 shi2
+更进一步	综合库:geng4 jin4 yi2 bu4	常用词:geng4 jin4 yi1 bu4
+朝曦	综合库:zhao1 xi1	常用词:chao2 xi1
+木栅	综合库:mu4 zha4	常用词:mu4 shan1
+木模	综合库:mu4 mo2	常用词:mu4 mu2
+本本分分	综合库:ben3 ben3 fen4 fen4	常用词:ben3 ben3 fen4 fen1
+朴树	综合库:po4 shu4	常用词:pu3 shu4
+架不住	综合库:jia4 bu2 zhu4	常用词:jia4 bu4 zhu4
+查不到	综合库:cha2 bu2 dao4	常用词:cha2 bu4 dao4
+柳毅传	综合库:liu3 yi4 zhuan4	常用词:liu3 yi4 chuan2
+栅格	综合库:shan1 ge2	常用词:zha4 ge2
+校场	综合库:xiao4 chang3	常用词:jiao4 chang3
+格栅灯	综合库:ge2 shan1 deng1	常用词:ge2 zha4 deng1
+棘爪	综合库:ji2 zhua3	常用词:ji2 zhao3
+棺材瓤子	综合库:guan1 cai2 rang2 zi3	常用词:guan1 cai2 rang2 zi5
+止不住	综合库:zhi3 bu2 zhu4	常用词:zhi3 bu4 zhu4
+止足之分	综合库:zhi3 zu2 zhi1 fen4	常用词:zhi3 zu2 zhi1 fen1
+步长	综合库:bu4 chang2	常用词:bu4 zhang3
+武藏	综合库:wu3 zang4	常用词:wu3 cang2
+死要面子	综合库:si3 yao4 mian4 zi3	常用词:si3 yao4 mian4 zi5
+段长度	综合库:duan4 chang2 du4	常用词:duan4 zhang3 du4
+毁于一旦	综合库:hui3 yu2 yi2 dan4	常用词:hui3 yu2 yi1 dan4
+比勒	综合库:bi3 le4	常用词:bi3 lei1
+毛发悚然	综合库:mao2 fa1 song3 ran2	常用词:mao2 fa4 song3 ran2
+毛发耸然	综合库:mao2 fa1 song3 ran2	常用词:mao2 fa4 song3 ran2
+毫不客气	综合库:hao2 bu2 ke4 qi4	常用词:hao2 bu4 ke4 qi4
+气数已尽	综合库:qi4 shu4 yi3 jin4	常用词:qi4 shu4 yi3 jin3
+水磨功夫	综合库:shui3 mo2 gong1 fu1	常用词:shui3 mo2 gong1 fu5
+水贴	综合库:shui3 tie3	常用词:shui3 tie1
+汪洋恣肆	综合库:wang1 yang2 zi1 si4	常用词:wang1 yang2 zi4 si4
+沉不住气	综合库:chen2 bu2 zhu4 qi4	常用词:chen2 bu4 zhu4 qi4
+波塞冬	综合库:bo1 sai4 dong1	常用词:bo1 sai1 dong1
+泪眼愁眉	综合库:lei4 yan3 chou2 me2	常用词:lei4 yan3 chou2 mei2
+泰阿	综合库:tai4 e1	常用词:tai4 a1
+派人参加	综合库:pai4 ren2 can1 jia1	常用词:pai4 ren2 shen1 jia1
+浅见薄识	综合库:qian3 jian4 bo2 shi2	常用词:qian3 jian4 bao2 shi2
+测量方法	综合库:ce4 liang4 fang1 fa3	常用词:ce4 liang2 fang1 fa3
+测量点	综合库:ce4 liang4 dian3	常用词:ce4 liang2 dian3
+测量误差	综合库:ce4 liang4 wu4 cha1	常用词:ce4 liang2 wu4 cha1
+济济彬彬	综合库:ji3 ji3 bin1 bin1	常用词:ji4 ji4 bin1 bin1
+浓装艳抹	综合库:nong2 zhuang1 yan4 mo4	常用词:nong2 zhuang1 yan4 mo3
+浮子	综合库:fu2 zi3	常用词:fu2 zi5
+海勒	综合库:hai3 le4	常用词:hai3 lei1
+淮南子	综合库:huai2 nan2 zi3	常用词:huai2 nan2 zi5
+深不见底	综合库:shen1 bu2 jian4 di3	常用词:shen1 bu4 jian4 di3
+温室效应	综合库:wen1 shi4 xiao4 ying1	常用词:wen1 shi4 xiao4 ying4
+滚子	综合库:gun3 zi3	常用词:gun3 zi5
+满负荷	综合库:man3 fu4 he2	常用词:man3 fu4 he4
+满足要求	综合库:man3 zu2 yao4 qiu2	常用词:man3 zu2 yao1 qiu2
+漂白粉	综合库:piao1 bai2 fen3	常用词:piao3 bai2 fen3
+潦潦草草	综合库:liao2 liao2 cao3 cao3	常用词:lao3 liao2 cao3 cao3
+澎湃汹涌	综合库:peng2 pai4 xiong1 yong3	常用词:peng1 pai4 xiong1 yong3
+激子	综合库:ji1 zi3	常用词:ji1 zi5
+炮筒子	综合库:pao4 tong3 zi3	常用词:pao4 tong3 zi5
+热核反应	综合库:re4 he2 fan3 ying1	常用词:re4 he2 fan3 ying4
+热轧	综合库:re4 zha2	常用词:re4 ya4
+焕然一新	综合库:huan4 ran2 yi4 xin1	常用词:huan4 ran2 yi1 xin1
+熊出没	综合库:xiong2 chu1 mei2	常用词:xiong2 chu1 mo4
+燕国	综合库:yan1 guo2	常用词:yan4 guo2
+燕然勒	综合库:yan4 ran2 le4	常用词:yan4 ran2 lei1
+燕郊	综合库:yan1 jiao1	常用词:yan4 jiao1
+爱乐	综合库:ai4 yue4	常用词:ai4 le4
+爱答不理	综合库:ai4 da1 bu4 li3	常用词:ai4 da2 bu4 li3
+父子情深	综合库:fu4 zi5 qing2 shen1	常用词:fu4 zi3 qing2 shen1
+狂为乱道	综合库:kuang2 wei2 luan4 dao4	常用词:kuang2 wei4 luan4 dao4
+狄更斯	综合库:di2 geng1 si1	常用词:di2 geng4 si1
+狗腿子	综合库:gou3 tui3 zi3	常用词:gou3 tui3 zi5
+狮子搏兔	综合库:shi1 zi3 bo2 tu4	常用词:shi1 zi5 bo2 tu4
+猫哭耗子	综合库:mao1 ku1 hao4 zi3	常用词:mao1 ku1 hao4 zi5
+猫爪	综合库:mao1 zhua3	常用词:mao1 zhao3
+玄参	综合库:xuan2 shen1	常用词:xuan2 can1
+率土之滨	综合库:shuai4 tu3 zhi1 bin1	常用词:lv4 tu3 zhi1 bin1
+王麻子	综合库:wang2 ma2 zi3	常用词:wang2 ma2 zi5
+琢玉	综合库:zhuo2 yu4	常用词:zuo2 yu4
+瑞利散射	综合库:rui4 li4 san4 she4	常用词:rui4 li4 san3 she4
+生气蓬勃	综合库:sheng1 qi4 bo2 bo2	常用词:sheng1 qi4 peng2 bo2
+甲乙丙丁	综合库:jia2 yi3 bing3 ding1	常用词:jia3 yi3 bing3 ding1
+电位差	综合库:dian4 wei4 cha1	常用词:dian4 wei4 cha4
+电力行业	综合库:dian4 li4 hang2 ye4	常用词:dian4 li4 xing2 ye4
+电子天平	综合库:dian4 zi3 tian1 ping2	常用词:dian4 zi5 tian1 ping2
+电子对抗	综合库:dian4 zi3 dui4 kang4	常用词:dian4 zi5 dui4 kang4
+电子战	综合库:dian4 zi3 zhan4	常用词:dian4 zi5 zhan4
+电子扫描	综合库:dian4 zi3 sao3 miao2	常用词:dian4 zi5 sao3 miao2
+电子束	综合库:dian4 zi3 shu4	常用词:dian4 zi5 shu4
+电子电路	综合库:dian4 zi3 dian4 lu4	常用词:dian4 zi5 dian4 lu4
+电子音乐	综合库:dian4 zi5 yin1 yue4	常用词:dian4 zi3 yin1 yue4
+电熨斗	综合库:dian4 yun4 dou4	常用词:dian4 yun4 dou3
+电磁干扰	综合库:dian4 ci2 gan4 rao3	常用词:dian4 ci2 gan1 rao3
+画影图形	综合库:hua4 yi3 tu2 xing2	常用词:hua4 ying3 tu2 xing2
+留不住	综合库:liu2 bu2 zhu4	常用词:liu2 bu4 zhu4
+留尾巴	综合库:liu2 wei3 ba1	常用词:liu2 wei3 ba5
+畸形发展	综合库:ji1 xing2 fa1 zhan1	常用词:ji1 xing2 fa1 zhan3
+疙疙瘩瘩	综合库:ge1 ge1 da1 da1	常用词:ge1 ge1 da1 da2
+病假	综合库:bing4 jia3	常用词:bing4 jia4
+的黎波里	综合库:di4 li2 bo1 li3	常用词:de5 li2 bo1 li3
+盈尺之地	综合库:ying3 chi3 zhi1 di4	常用词:ying2 chi3 zhi1 di4
+相位差	综合库:xiang1 wei4 cha1	常用词:xiang4 wei4 cha4
+相角	综合库:xiang1 jiao3	常用词:xiang4 jiao3
+相适应	综合库:xiang1 shi4 ying1	常用词:xiang1 shi4 ying4
+相间	综合库:xiang1 jian1	常用词:xiang1 jian4
+省方观民	综合库:xing3 fang1 guan1 min2	常用词:sheng3 fang1 guan1 min2
+眉头一皱	综合库:mei2 tou5 yi2 zhou4	常用词:mei2 tou5 yi1 zhou4
+看不到	综合库:kan4 bu2 dao4	常用词:kan4 bu4 dao4
+看不见	综合库:kan4 bu2 jian4	常用词:kan4 bu4 jian4
+看门人	综合库:kan4 men2 ren2	常用词:kan1 men2 ren2
+看门狗	综合库:kan4 men2 gou3	常用词:kan1 men2 gou3
+眼皮子浅	综合库:yan3 pi2 zi3 qian3	常用词:yan3 pi2 zi5 qian3
+睁眼瞎子	综合库:zheng1 yan3 xia1 zi3	常用词:zheng1 yan3 xia1 zi5
+知识库	综合库:zhi1 shi4 ku4	常用词:zhi1 shi2 ku4
+码长	综合库:ma3 chang2	常用词:ma3 zhang3
+砂子	综合库:sha1 zi3	常用词:sha1 zi5
+砍瓜切菜	综合库:kan3 gua1 qie1 cai4	常用词:kan3 gua1 qie4 cai4
+磁感应	综合库:ci2 gan3 ying1	常用词:ci2 gan3 ying4
+神差	综合库:shen2 chai1	常用词:shen2 cha4
+神荼郁垒	综合库:shen2 shu1 yu4 lv4	常用词:shen2 tu2 yu4 lei3
+祸福相倚	综合库:huo4 fu2 xiang1 yi1	常用词:huo4 fu2 xiang1 yi3
+禁不住	综合库:jin1 bu2 zhu4	常用词:jin1 bu4 zhu4
+福寿天成	综合库:fu2 shou4 tian1 cheng4	常用词:fu2 shou4 tian1 cheng2
+福寿绵长	综合库:fu2 shou4 mian2 chang2	常用词:fu2 shou4 mian2 zhang3
+离子	综合库:li2 zi5	常用词:li2 zi3
+穷折腾	综合库:qiong2 zhe1 teng2	常用词:qiong2 zhe1 teng5
+空位	综合库:kong1 wei4	常用词:kong4 wei4
+空无一人	综合库:kong1 wu2 yi4 ren2	常用词:kong1 wu2 yi1 ren2
+空白支票	综合库:kong1 bai2 zhi1 piao4	常用词:kong4 bai2 zhi1 piao4
+空白符	综合库:kong1 bai2 fu2	常用词:kong4 bai2 fu2
+空行	综合库:kong1 hang2	常用词:kong1 xing2
+空转	综合库:kong1 zhuan3	常用词:kong1 zhuan4
+空隙	综合库:kong1 xi4	常用词:kong4 xi4
+窝囊气	综合库:wo1 nang2 qi4	常用词:wo1 nang1 qi4
+窝里反	综合库:wo1 li3 fan3	常用词:wo1 li5 fan3
+站不住脚	综合库:zhan4 bu2 zhu4 jiao3	常用词:zhan4 bu4 zhu4 jiao3
+端子	综合库:duan1 zi3	常用词:duan1 zi5
+符合要求	综合库:fu2 he2 yao4 qiu2	常用词:fu2 he2 yao1 qiu2
+第一个	综合库:di4 yi2 ge4	常用词:di4 yi1 ge4
+第一代	综合库:di4 yi2 dai4	常用词:di4 yi1 dai4
+第一名	综合库:di4 yi4 ming2	常用词:di4 yi1 ming2
+第一幕	综合库:di4 yi2 mu4	常用词:di4 yi1 mu4
+第一流	综合库:di4 yi4 liu2	常用词:di4 yi1 liu2
+第一点	综合库:di4 yi4 dian3	常用词:di4 yi1 dian3
+第一面	综合库:di4 yi2 mian4	常用词:di4 yi1 mian4
+筠连	综合库:jun1 lian2	常用词:yun2 lian2
+粘度计	综合库:nian2 du4 ji4	常用词:zhan1 du4 ji4
+精神不振	综合库:jing1 shen2 bu2 zhen4	常用词:jing1 shen2 bu4 zhen4
+糊糊涂涂	综合库:hu2 hu2 tu1 tu1	常用词:hu1 hu1 tu2 tu2
+系统误差	综合库:xi4 tong3 wu4 cha4	常用词:xi4 tong3 wu4 cha1
+红丝暗系	综合库:hong2 si1 an4 ji4	常用词:hong2 si1 an4 xi4
+红得发紫	综合库:hong2 de2 fa1 zi3	常用词:hong2 de5 fa1 zi3
+纯合子	综合库:chun2 he2 zi5	常用词:chun2 he2 zi3
+纲常扫地	综合库:gang1 chang2 sao4 di4	常用词:gang1 chang2 sao3 di4
+经不住	综合库:jing1 bu2 zhu4	常用词:jing1 bu4 zhu4
+经史子集	综合库:jing1 shi3 zi3 ji2	常用词:jing1 shi3 zi5 ji2
+绑扎	综合库:bang3 za1	常用词:bang3 zha1
+绕脖子	综合库:rao4 bo2 zi3	常用词:rao4 bo2 zi5
+给水泵	综合库:gei3 shui3 beng4	常用词:ji3 shui3 beng4
+给水管	综合库:gei3 shui3 guan3	常用词:ji3 shui3 guan3
+绝缘子	综合库:jue2 yuan2 zi3	常用词:jue2 yuan2 zi5
+维勒	综合库:wei2 le4	常用词:wei2 lei1
+绷不住	综合库:beng1 bu2 zhu4	常用词:beng1 bu4 zhu4
+网开一面	综合库:wang3 kai1 yi2 mian4	常用词:wang3 kai1 yi1 mian4
+网球王子	综合库:wang3 qiu2 wang2 zi5	常用词:wang3 qiu2 wang2 zi3
+网络应用	综合库:wang3 luo4 ying1 yong4	常用词:wang3 luo4 ying4 yong4
+罗卜	综合库:luo2 bu3	常用词:luo2 bo5
+罗塞尔	综合库:luo2 sai4 er3	常用词:luo2 sai1 er3
+翘尾巴	综合库:qiao4 wei3 ba1	常用词:qiao4 wei3 ba5
+翘辫子	综合库:qiao4 bian4 zi3	常用词:qiao4 bian4 zi5
+翻斗车	综合库:fan1 dou4 che1	常用词:fan1 dou3 che1
+老油子	综合库:lao3 you2 zi3	常用词:lao3 you2 zi5
+老调重弹	综合库:lao3 diao4 zhong4 dan4	常用词:lao3 diao4 chong2 tan2
+耐不住	综合库:nai4 bu2 zhu4	常用词:nai4 bu4 zhu4
+聚在一起	综合库:ju4 zai4 yi4 qi3	常用词:ju4 zai4 yi1 qi3
+背包客	综合库:bei4 bao1 ke4	常用词:bei1 bao1 ke4
+胡为乱信	综合库:hu2 wei2 luan4 xin4	常用词:hu2 wei4 luan4 xin4
+脏心烂肺	综合库:zang1 xin1 lan4 fei4	常用词:zang4 xin1 lan4 fei4
+膻中	综合库:shan1 zhong1	常用词:dan4 zhong1
+自动应答	综合库:zi4 dong4 ying1 da2	常用词:zi4 dong4 ying4 da2
+自动更新	综合库:zi4 dong4 geng4 xin1	常用词:zi4 dong4 geng1 xin1
+自适应性	综合库:zi4 shi4 ying1 xing4	常用词:zi4 shi4 ying4 xing4
+芯子	综合库:xin1 zi3	常用词:xin4 zi3
+花花肠子	综合库:hua1 hua1 chang2 zi3	常用词:hua1 hua1 chang2 zi5
+苏利耶	综合库:su1 li4 ye1	常用词:su1 li4 ye2
+苟安一隅	综合库:gou3 an1 yi4 yu2	常用词:gou3 an1 yi1 yu2
+草草率率	综合库:cao3 cao3 shuai4 shuai4	常用词:cao3 cao3 shuai4 lv4
+莫不是	综合库:mo4 bu2 shi4	常用词:mo4 bu4 shi4
+莫干山	综合库:mo4 gan1 shan1	常用词:mo4 gan4 shan1
+莫邪	综合库:mo4 ye2	常用词:mo4 xie2
+葛仙翁	综合库:ge3 xian1 weng1	常用词:ge2 xian1 weng1
+蒙古文	综合库:meng2 gu3 wen2	常用词:meng3 gu3 wen2
+蔊菜	综合库:han4 cai4	常用词:han3 cai4
+薄暮	综合库:bao2 mu4	常用词:bo2 mu4
+薄衣	综合库:bo2 yi1	常用词:bao2 yi1
+薄钢板	综合库:bo2 gang1 ban3	常用词:bao2 gang1 ban3
+藏羚羊	综合库:zang4 ling2 yang2	常用词:cang2 ling2 yang2
+藤子	综合库:teng2 zi3	常用词:teng2 zi5
+螺杆	综合库:luo2 gan1	常用词:luo2 gan3
+螺杆式	综合库:luo2 gan1 shi4	常用词:luo2 gan3 shi4
+行为主义	综合库:xing2 wei4 zhu3 yi4	常用词:xing2 wei2 zhu3 yi4
+行为主体	综合库:xing2 wei4 zhu3 ti3	常用词:xing2 wei2 zhu3 ti3
+行号	综合库:hang2 hao4	常用词:hang2 hao2
+行头	综合库:xing2 tou2	常用词:xing2 tou5
+行频	综合库:hang2 pin2	常用词:xing2 pin2
+行风	综合库:hang2 feng1	常用词:xing2 feng1
+衣冠济济	综合库:yi1 guan1 ji3 ji3	常用词:yi1 guan1 ji4 ji4
+补假	综合库:bu3 jia3	常用词:bu3 jia4
+装孙子	综合库:zhuang1 sun1 zi3	常用词:zhuang1 sun1 zi5
+要不是	综合库:yao4 bu2 shi4	常用词:yao4 bu4 shi4
+言差语错	综合库:yan2 cha1 yu3 cuo4	常用词:yan2 cha4 yu3 cuo4
+记不住	综合库:ji4 bu2 zhu4	常用词:ji4 bu4 zhu4
+设计铺谋	综合库:she4 ji4 pu1 mou2	常用词:she4 ji4 pu4 mou2
+请等一下	综合库:qing3 deng3 yi2 xia4	常用词:qing3 deng3 yi1 xia4
+调位	综合库:tiao2 wei4	常用词:diao4 wei4
+调升	综合库:tiao2 sheng1	常用词:diao4 sheng1
+调压	综合库:tiao2 ya1	常用词:diao4 ya1
+调峰	综合库:tiao2 feng1	常用词:diao4 feng1
+调差	综合库:tiao2 cha1	常用词:diao4 cha4
+调测	综合库:tiao2 ce4	常用词:diao4 ce4
+调速	综合库:tiao2 su4	常用词:diao4 su4
+调速器	综合库:tiao2 su4 qi4	常用词:diao4 su4 qi4
+调酒	综合库:tiao2 jiu3	常用词:diao4 jiu3
+调香	综合库:tiao2 xiang1	常用词:diao4 xiang1
+谐调	综合库:xie2 tiao2	常用词:xie2 diao4
+负荷	综合库:fu4 he2	常用词:fu4 he4
+败子回头	综合库:bai4 zi3 hui2 tou2	常用词:bai4 zi5 hui2 tou2
+质子	综合库:zhi4 zi3	常用词:zhi4 zi5
+质朴无华	综合库:zhi4 pu3 wu2 a2	常用词:zhi4 piao2 wu2 hua2
+贱骨头	综合库:jian4 gu3 tou2	常用词:jian4 gu2 tou5
+赔不是	综合库:pei2 bu2 shi4	常用词:pei2 bu4 shi4
+起子	综合库:qi3 zi3	常用词:qi3 zi5
+趔趔趄趄	综合库:lie4 lie4 qie4 qie4	常用词:lie4 lie4 qie4 ju1
+跌脚搥胸	综合库:die1 jiao3 chui1 xiong1	常用词:die1 jiao3 chui2 xiong1
+跑马卖解	综合库:pao3 ma3 mai4 jie4	常用词:pao3 ma3 mai4 xie4
+蹊径	综合库:xi1 jing4	常用词:qi1 jing4
+轧制	综合库:zha2 zhi4	常用词:ya4 zhi4
+转台	综合库:zhuan3 tai2	常用词:zhuan4 tai2
+转差率	综合库:zhuan3 cha1 lv4	常用词:zhuan3 cha4 lv4
+转速表	综合库:zhuan3 su4 biao3	常用词:zhuan4 su4 biao3
+轮不到	综合库:lun2 bu2 dao4	常用词:lun2 bu4 dao4
+软件应用	综合库:ruan3 jian4 ying1 yong4	常用词:ruan3 jian4 ying4 yong4
+软刀子	综合库:ruan3 dao1 zi3	常用词:ruan3 dao1 zi5
+软钉子	综合库:ruan3 ding1 zi3	常用词:ruan3 ding1 zi5
+软骨头	综合库:ruan3 gu3 tou2	常用词:ruan3 gu2 tou5
+轻财好士	综合库:qing1 cai2 hao4 shi4	常用词:qing1 cai2 hao3 shi4
+轻财好施	综合库:qing1 cai2 hao3 shi1	常用词:qing1 cai2 hao4 shi1
+轻轻地	综合库:qing1 qing1 di4	常用词:qing1 qing1 de5
+较长时间	综合库:jiao4 chang2 shi2 jian1	常用词:jiao4 zhang3 shi2 jian1
+边缘效应	综合库:bian1 yuan2 xiao4 ying1	常用词:bian1 yuan2 xiao4 ying4
+还施彼身	综合库:huan2 shi1 bi3 shen1	常用词:hai2 shi1 bi3 shen1
+进一步	综合库:jin4 yi2 bu4	常用词:jin4 yi1 bu4
+进德修业	综合库:jin4 de4 xiu1 ye4	常用词:jin4 de2 xiu1 ye4
+进给	综合库:jin4 gei3	常用词:jin4 ji3
+连在一起	综合库:lian2 zai4 yi4 qi3	常用词:lian2 zai4 yi1 qi3
+适应度	综合库:shi4 ying1 du4	常用词:shi4 ying4 du4
+逐行	综合库:zhu2 hang2	常用词:zhu2 xing2
+逐行扫描	综合库:zhu2 hang2 sao3 miao2	常用词:zhu2 xing2 sao3 miao2
+逮捕令	综合库:dai3 bu3 ling4	常用词:dai4 bu3 ling4
+遇不到	综合库:yu4 bu2 dao4	常用词:yu4 bu4 dao4
+避而不见	综合库:bi4 er2 bu2 jian4	常用词:bi4 er2 bu4 jian4
+都鄙有章	综合库:du1 bi3 you3 zhang1	常用词:dou1 bi3 you3 zhang1
+酌情处理	综合库:zhuo2 qing2 chu4 li3	常用词:zhuo2 qing2 chu3 li3
+重传	综合库:chong2 chuan2	常用词:zhong4 chuan2
+重命名	综合库:chong2 ming4 ming2	常用词:zhong4 ming4 ming2
+重定向	综合库:chong2 ding4 xiang4	常用词:zhong4 ding4 xiang4
+重山	综合库:chong2 shan1	常用词:zhong4 shan1
+重归	综合库:chong2 gui1	常用词:zhong4 gui1
+重放	综合库:chong2 fang4	常用词:zhong4 fang4
+重画	综合库:chong2 hua4	常用词:zhong4 hua4
+重码	综合库:chong2 ma3	常用词:zhong4 ma3
+重试	综合库:chong2 shi4	常用词:zhong4 shi4
+野山参	综合库:ye3 shan1 shen1	常用词:ye3 shan1 can1
+量度	综合库:liang4 du4	常用词:liang2 du4
+量程	综合库:liang4 cheng2	常用词:liang2 cheng2
+量角器	综合库:liang4 jiao3 qi4	常用词:liang2 jiao3 qi4
+钝兵挫锐	综合库:dun4 bing1 ce4 rui4	常用词:dun4 bing1 cuo4 rui4
+钻床	综合库:zuan1 chuang2	常用词:zuan4 chuang2
+销子	综合库:xiao1 zi3	常用词:xiao1 zi5
+锯子	综合库:ju4 zi3	常用词:ju4 zi5
+长三角	综合库:chang2 san1 jiao3	常用词:zhang3 san1 jiao3
+长休	综合库:chang2 xiu1	常用词:zhang3 xiu1
+长宁	综合库:chang2 ning2	常用词:zhang3 ning2
+长尾	综合库:chang2 wei3	常用词:zhang3 wei3
+长平	综合库:chang2 ping2	常用词:zhang3 ping2
+长明	综合库:chang2 ming2	常用词:zhang3 ming2
+长杆	综合库:chang2 gan1	常用词:zhang3 gan1
+长相依	综合库:chang2 xiang4 yi1	常用词:zhang3 xiang4 yi1
+长路	综合库:chang2 lu4	常用词:zhang3 lu4
+长针	综合库:chang2 zhen1	常用词:zhang3 zhen1
+长靴	综合库:chang2 xue1	常用词:zhang3 xue1
+长须鲸	综合库:chang2 xu1 jing1	常用词:zhang3 xu1 jing1
+门把手	综合库:men2 ba3 shou3	常用词:men2 ba4 shou3
+间歇期	综合库:jian1 xie1 qi1	常用词:jian4 xie1 qi1
+阿堵物	综合库:e1 du3 wu4	常用词:a1 du3 wu4
+阿房	综合库:e1 pang2	常用词:a1 fang2
+降妖	综合库:xiang2 yao1	常用词:jiang4 yao1
+隐隐绰绰	综合库:yin3 yin4 chuo4 chuo4	常用词:yin3 yin3 chuo4 chuo4
+难于启齿	综合库:nan2 yi3 qi3 chi3	常用词:nan2 yu2 qi3 chi3
+难近母	综合库:nan4 jin4 mu3	常用词:nan2 jin4 mu3
+静电感应	综合库:jing4 dian4 gan3 ying1	常用词:jing4 dian4 gan3 ying4
+靠不住	综合库:kao4 bu2 zhu4	常用词:kao4 bu4 zhu4
+韩湘子	综合库:han2 xiang1 zi3	常用词:han2 xiang1 zi5
+顶不住	综合库:ding3 bu2 zhu4	常用词:ding3 bu4 zhu4
+顺顺当当	综合库:shun4 shun4 dang4 dang4	常用词:shun4 shun4 dang1 dang1
+预处理	综合库:yu4 chu4 li3	常用词:yu4 chu3 li3
+预防为主	综合库:yu4 fang2 wei4 zhu3	常用词:yu4 fang2 wei2 zhu3
+频率响应	综合库:pin2 lv4 xiang3 ying1	常用词:pin2 lv4 xiang3 ying4
+额首称庆	综合库:e2 shou1 cheng1 qing4	常用词:e2 shou3 cheng1 qing4
+风行一时	综合库:feng1 xing2 yi1 shi1	常用词:feng1 xing2 yi1 shi2
+饵名钓禄	综合库:er3 wen2 diao4 lu4	常用词:er3 ming2 diao4 lu4
+饶有兴味	综合库:rao2 you3 xing1 wei4	常用词:rao2 you3 xing4 wei4
+马可福音	综合库:ma3 ke3 fu1 yin1	常用词:ma3 ke3 fu2 yin1
+马太福音	综合库:ma3 tai4 fu1 yin1	常用词:ma3 tai4 fu2 yin1
+驮子	综合库:duo4 zi5	常用词:tuo2 zi5
+高负荷	综合库:gao1 fu4 he2	常用词:gao1 fu4 he4
+魔高一丈	综合库:mo2 gao1 yi2 zhang4	常用词:mo2 gao1 yi1 zhang4
+鸿鹄	综合库:hong2 hu2	常用词:hong2 gu3
+鸿鹄之志	综合库:hong2 hu2 zhi1 zhi4	常用词:hong2 gu3 zhi1 zhi4
+黄柏	综合库:huang2 bo4	常用词:huang2 bai3
+黄毛丫头	综合库:huang2 mao2 ya1 tou2	常用词:huang2 mao2 ya1 tou5
+黏着	综合库:nian2 zhe5	常用词:nian2 zhuo2
+龙生九子	综合库:long2 sheng1 jiu3 zi3	常用词:long2 sheng1 jiu3 zi5
+龟壳	综合库:gui1 qiao4	常用词:gui1 ke2

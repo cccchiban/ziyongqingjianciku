@@ -12,6 +12,12 @@ __pycache__/
 综合词库.dict.yaml
 综合词库_split/
 
+# 成语词库的原始词典数据（约 72MB，可由 scripts/01_download.py 重新拉取）
+成语/爬取资料/raw/
+
+# 世界文学名著词库的维基 wikitext 缓存（可重抓，单个不大但文件多）
+文学作品/名著/raw/
+
 # 常用词库的原始评论语料合计约 512MB，不入库跟踪，由 download.py 重新拉取。
 常用词/爬取资料/raw/
 
@@ -27,3 +33,16 @@ __pycache__/
 植物/scripts/data/syn_bulk.tsv
 植物/scripts/data/plant_entries.tsv
 植物/scripts/data/plant_wordlist.tsv
+
+# 英语词典词库的原始词典表（约 63MB，可由 00_download.py 重新拉取）
+英语/词典/scripts/data/
+
+# 常用词库第二轮语料（名著/小说/天涯/贴吧，合计约 1GB，含天涯压缩包缓存），
+# 可由 常用词/爬取资料/scripts/download2_*.py 重新拉取，不入库跟踪；
+# 统计结果 stats2/ 与生成脚本照常入库。
+常用词/爬取资料/raw2/
+
+# 常用词库第三轮贴吧语料（三个新数据集的原始分片 920MB + 规整后 1.54 亿字），
+# 可由 常用词/爬取资料/scripts/download3_tieba.py 与 build3_tieba.py 重新生成，
+# 不入库跟踪；stats2/src_tieba.csv 等统计结果照常入库。
+常用词/爬取资料/raw3/

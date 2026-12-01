@@ -1369,6 +1369,8 @@
 钻石头盔	zuan4 shi2 tou2 kui1	820
 钻石胸甲	zuan4 shi2 xiong1 jia3	820
 钻石靴子	zuan4 shi2 xue1 zi5	820
+凋零骷髅	diao1 ling2 ku1 lou2	819
+萤石	ying2 shi2	819
 脉冲	mai4 chong1	815
 粘土	nian2 tu3	815
 青色	qing1 se4	815
@@ -3530,6 +3532,7 @@
 子空间泡泡	zi5 kong1 jian1 pao4 pao4	760
 棕色爬行者盾徽	zong1 se4 pa2 xing2 zhe3 dun4 hui1	760
 走搭	zou3 da1	760
+凋零风暴	diao1 ling2 feng1 bao4	759
 边境之角	bian1 jing4 zhi1 jiao3	755
 布尔值布尔型	bu4 er3 zhi2 bu4 er3 xing2	755
 地图编辑器	di4 tu2 bian1 ji2 qi4	755
@@ -3770,6 +3773,7 @@
 最大返回实体数	zui4 da4 fan3 hui2 shi2 ti3 shu4	745
 最低高度	zui4 di1 gao1 du4	745
 最高高度	zui4 gao1 gao1 du4	745
+草块	cao3 kuai4	740
 地狱苗	di4 yu4 miao2	740
 掉落物	diao4 luo4 wu4	740
 丢弃物品	diu1 qi4 wu4 pin3	740
@@ -3794,12 +3798,14 @@
 开始了	kai1 shi3 le5	740
 苦力怕光影	ku3 li4 pa4 guang1 ying3	740
 盔甲值	kui1 jia3 zhi2	740
+拉杆	la1 gan3	740
 炼药台	lian4 yao4 tai2	740
 冒险元素更新	mao4 xian3 yuan2 su4 geng1 xin1	740
 秘密更新	mi4 mi4 geng1 xin1	740
 秘密周六更新	mi4 mi4 zhou1 liu4 geng1 xin1	740
 命令方	ming4 ling4 fang1	740
 蘑菇汤	mo2 gu1 tang1	740
+模组	mo2 zu3	740
 末影蛋	mo4 ying3 dan4	740
 木楼梯	mu4 lou2 ti1	740
 木栅栏	mu4 zha4 lan2	740
@@ -3808,6 +3814,7 @@
 配方表	pei4 fang1 biao3	740
 去皮合金欢原木	qu4 pi2 he2 jin1 huan1 yuan2 mu4	740
 认购	ren4 gou4	740
+熔炉	rong2 lu2	740
 软件服	ruan3 jian4 fu2	740
 射杀	she4 sha1	740
 生成建筑	sheng1 cheng2 jian4 zhu4	740
@@ -3818,11 +3825,13 @@
 双草丛	shuang1 cao3 cong2	740
 死了	si3 le5	740
 条纹之地	tiao2 wen2 zhi1 di4	740
+铁块	tie3 kuai4	740
 完成	wan2 cheng2	740
 万圣节更新	wan4 sheng4 jie2 geng1 xin1	740
 纹理包	wen2 li3 bao1	740
 无中生有	wu2 zhong1 sheng1 you3	740
 橡木板	xiang4 mu4 ban3	740
+小白	xiao3 bai2	740
 虚无世界	xu1 wu2 shi4 jie4	740
 氧化铜块	yang3 hua4 tong2 kuai4	740
 罂粟	ying1 su4	740
@@ -4244,6 +4253,14 @@
 钻石裤腿	zuan4 shi2 ku4 tui3	730
 钻石盔甲	zuan4 shi2 kui1 jia3	730
 钻石质	zuan4 shi2 zhi4	730
+凋零骑士	diao1 ling2 qi2 shi4	729
+白桦木	bai2 hua4 mu4	728
+流浪者	liu2 lang4 zhe3	728
+掠夺者	lve4 duo2 zhe3	728
+蒲公英	pu2 gong1 ying1	728
+石按钮	shi2 an4 niu3	728
+铁栅栏	tie3 zha4 lan2	728
+小僵尸	xiao3 jiang1 shi1	728
 白色染色粘土	bai2 se4 ran3 se4 nian2 tu3	725
 饱和药水	bao3 he2 yao4 shui3	725
 被戳死了	bei4 chuo1 si3 le5	725
@@ -5371,6 +5388,14 @@
 最小化时	zui4 xiao3 hua4 shi2	720
 最小值不能大于最大值	zui4 xiao3 zhi2 bu4 neng2 da4 yu2 zui4 da4 zhi2	720
 坐标已复制到剪贴板	zuo4 biao1 yi3 fu4 zhi4 dao4 jian3 tie1 ban3	720
+粉色羊毛	fen3 se4 yang2 mao2	716
+海洋蜘蛛	hai3 yang2 zhi1 zhu1	716
+僵尸骑士	jiang1 shi1 qi2 shi4	716
+骷髅弓手	ku1 lou2 gong1 shou3	716
+骷髅骑士	ku1 lou2 qi2 shi4	716
+木压力板	mu4 ya1 li4 ban3	716
+石压力板	shi2 ya1 li4 ban3	716
+橡木树叶	xiang4 mu4 shu4 ye4	716
 不存在该指定名称的玩家	bu4 cun2 zai4 gai1 zhi3 ding4 ming2 cheng1 de5 wan2 jia1	715
 对象没有可以移除的效果	dui4 xiang4 mei2 you3 ke3 yi3 yi2 chu2 de5 xiao4 guo3	715
 对象免疫指定的伤害类型	dui4 xiang4 mian3 yi4 zhi3 ding4 de5 shang1 hai4 lei4 xing2	715
@@ -6984,6 +7009,9 @@
 无法安装更多此种升级卡	wu2 fa3 an1 zhuang1 geng4 duo1 ci3 zhong3 sheng1 ji2 ka3	705
 只接受自动化系统的请求	zhi3 jie1 shou4 zi4 dong4 hua4 xi4 tong3 de5 qing3 qiu2	705
 置顶自动合成得到的物品	zhi4 ding3 zi4 dong4 he2 cheng2 de2 dao4 de5 wu4 pin3	705
+深灰色羊毛	shen1 hui1 se4 yang2 mao2	704
+深绿色羊毛	shen1 lv4 se4 yang2 mao2	704
+岩浆史莱姆	yan2 jiang1 shi3 lai2 mu3	704
 尝试使用对应流体而非物品	chang2 shi4 shi3 yong4 dui4 ying4 liu2 ti3 er2 fei1 wu4 pin3	700
 存储元件物品没有内部界面	cun2 chu3 yuan2 jian4 wu4 pin3 mei2 you3 nei4 bu4 jie4 mian4	700
 当物品合成时发出红石信号	dang1 wu4 pin3 he2 cheng2 shi2 fa1 chu1 hong2 shi2 xin4 hao4	700

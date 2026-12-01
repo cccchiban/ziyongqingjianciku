@@ -24,6 +24,7 @@ AI	A I	1120
 AGI	A G I	1120
 向量	xiang4 liang4	1120
 量化	liang4 hua4	1120
+词元	ci2 yuan2	1120
 Transformer	T r a n s f o r m e r	1000
 注意力机制	zhu4 yi4 li4 ji1 zhi4	1000
 自注意力	zi4 zhu4 yi4 li4	1000
@@ -144,6 +145,11 @@ D老师	D lao3 shi1	1000
 糖包	tang2 bao1	1000
 K老师	K lao3 shi1	1000
 G老师	G lao3 shi1	1000
+多模态	duo1 mo2 tai4	1000
+具身智能	ju4 shen1 zhi4 neng2	1000
+世界模型	shi4 jie4 mo2 xing2	1000
+思维链	si1 wei2 lian4	1000
+智能经济	zhi4 neng2 jing1 ji4	1000
 位置编码	wei4 zhi4 bian1 ma3	900
 残差连接	can2 cha4 lian2 jie1	900
 层归一化	ceng2 gui1 yi1 hua4	900
@@ -249,6 +255,23 @@ A/B测试	A / B ce4 shi4	900
 对抗样本	dui4 kang4 yang4 ben3	900
 审核策略	shen3 he2 ce4 lve4	900
 兜底话术	dou1 di3 hua4 shu4	900
+词元经济	ci2 yuan2 jing1 ji4	900
+多智能体协同	duo1 zhi4 neng2 ti3 xie2 tong2	900
+服务编排	fu2 wu4 bian1 pai2	900
+高质量词元服务	gao1 zhi4 liang4 ci2 yuan2 fu2 wu4	900
+检索增强	jian3 suo3 zeng1 qiang2	900
+开源大模型	kai1 yuan2 da4 mo2 xing2	900
+模型自进化	mo2 xing2 zi4 jin4 hua4	900
+强化学习	qiang2 hua4 xue2 xi2	900
+数据要素	shu4 ju4 yao4 su4	900
+数字人	shu4 zi4 ren2	900
+推理芯片	tui1 li3 xin1 pian4	900
+文生视频	wen2 sheng1 shi4 pin2	900
+一人公司	yi1 ren2 gong1 si1	900
+智能体工程化	zhi4 neng2 ti3 gong1 cheng2 hua4	900
+智能体终端	zhi4 neng2 ti3 zhong1 duan1	900
+智能向善	zhi4 neng2 xiang4 shan4	900
+自主算力	zi4 zhu3 suan4 li4	900
 结构化输出模式	jie2 gou4 hua4 shu1 chu1 mo2 shi4	800
 上下文工程实践	shang4 xia4 wen2 gong1 cheng2 shi2 jian4	800
 注意力头	zhu4 yi4 li4 tou2	800
@@ -325,3 +348,19 @@ AI编程助手	A I bian1 cheng2 zhu4 shou3	800
 虚拟形象	xu1 ni3 xing2 xiang4	800
 动作捕捉	dong4 zuo4 bu3 zhuo1	800
 变声	bian4 sheng1	800
+长上下文	chang2 shang4 xia4 wen2	800
+递归自进化	di4 gui1 zi4 jin4 hua4	800
+函数调用	han2 shu4 diao4 yong4	800
+合成数据	he2 cheng2 shu4 ju4	800
+后训练	hou4 xun4 lian4	800
+记忆体	ji4 yi4 ti3	800
+就业友好型	jiu4 ye4 you3 hao3 xing2	800
+具身智能实景实训	ju4 shen1 zhi4 neng2 shi2 jing3 shi2 xun4	800
+模型蒸馏	mo2 xing2 zheng1 liu2	800
+任务分发	ren4 wu4 fen1 fa1	800
+首词时延	shou3 ci2 shi2 yan2	800
+提示注入	ti2 shi4 zhu4 ru4	800
+有界自进化	you3 jie4 zi4 jin4 hua4	800
+语音克隆	yu3 yin1 ke4 long2	800
+智能密度	zhi4 neng2 mi4 du4	800
+无本体数据	wu2 ben3 ti3 shu4 ju4	700
